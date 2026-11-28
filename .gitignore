@@ -1,0 +1,7 @@
+.dns-keys/
+.dns-trust/
+.venv/
+__pycache__/
+*.py[cod]
+*.pem
+.DS_Store
