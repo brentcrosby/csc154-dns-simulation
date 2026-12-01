@@ -1,6 +1,6 @@
 # DNS client and demo
 
-Use the same project folder as the server. If you just received the client ZIP, put `dns_client.py`, `CLIENT.md`, and `tests/test_validation.py` in the existing repository at those paths. Keep the server files and its tests in place.
+Run the client from the same project folder as the server. The steps below copy the public key into the client's default trust directory, so you can run lookups without passing `--trust-key` each time.
 
 ## Run a lookup
 
